@@ -1,0 +1,7 @@
+1- Activar el entorno virtual
+
+    conda activate venv/
+
+2- Instalar los paquetes del requirements.txt en sus versiones exactar (-r)
+
+    pip install -r requirements.txt
